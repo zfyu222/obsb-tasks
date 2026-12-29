@@ -17,6 +17,7 @@
     "src/graph-canvas.ts",
     "src/graph-layout.ts",
     "src/graph-viewport.ts",
+    "src/icons.ts",
     "src/inspector.ts",
     "src/legacy-codec.ts",
     "src/main.ts",
